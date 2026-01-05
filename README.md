@@ -22,6 +22,7 @@ RIC requires the following external libraries:
 ```bash
 pip install riccfe
 ```
+You can also just download and import riccfe.py directly.
 
 ## 🚀 Demo
 The core logic is handled by the RICExplainer class.
